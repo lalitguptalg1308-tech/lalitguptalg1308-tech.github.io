@@ -176,7 +176,11 @@ footer a,footer span{min-height:44px;display:flex;align-items:center}
 #spin{position:absolute;left:50%;top:calc(50% - 56px);width:36px;height:36px;margin-left:-18px;border:2px solid #ffffff40;border-top-color:#fff;border-radius:50%;animation:s .8s linear infinite;pointer-events:none}
 @keyframes s{to{transform:rotate(1turn)}}
 
+@media(max-width:1365px){.tall .txt{gap:8px}.tall .key{min-width:34px;height:34px}}
 @media(max-width:1080px){
+  .tall .key{display:none}
+  .tall .txt b,.tall .txt b+span{white-space:normal}
+  .tall{align-self:stretch}.tall .txt{align-items:flex-start}
   .tools li{font-size:12px;letter-spacing:-.02em}
   .desk{grid-template-areas:"m m m m m m m m m m m m" "n n n n n n c c c c c c" "s s s s s s l l l l l l" "t t t t t t p p p p p p";grid-template-rows:none}
   .mix{grid-template-columns:1fr 1fr}
@@ -193,9 +197,6 @@ footer a,footer span{min-height:44px;display:flex;align-items:center}
   .row,.col{display:contents}
   .card{width:100%}
   .wide,.square,.about,.col .press{grid-column:span 2}
-  .tall .key{display:none}
-  .tall .txt b,.tall .txt b+span{white-space:normal}
-  .tall{align-self:stretch}.tall .txt{align-items:flex-start}
   .links a{flex-wrap:wrap;gap:2px 20px}
   #steps{display:none}
 }
