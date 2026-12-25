@@ -22,38 +22,26 @@ window.SITE = {
       { id: "yellow", title: "The new Yellow Pages", kind: "Yellow Pages Malta, promo", shape: "tall" }
     ],
     [
-      { id: "goboult", title: "Meet the GoBoult WiredX", kind: "GoBoult, product reel", shape: "tall" },
+      { id: "halive-hooks", title: "Why hooks decide everything", kind: "Halive, reel", shape: "tall" },
       { id: "founderstack-ai-ads", title: "Which AI makes better ads?", kind: "FounderStack, YouTube opening", shape: "wide", under: "about" },
-      { id: "tripli-mussoorie", title: "A weekend in Mussoorie", kind: "Tripli Hotels, travel reel", shape: "tall" }
+      { id: "gully-labs-community", title: "No link in bio", kind: "Gully Labs, reel", shape: "tall" }
     ],
     [
       { id: "gully-labs-film", title: "Streets and sneakers", kind: "Gully Labs, brand film", shape: "square" },
-      { id: "halive-hooks", title: "Why hooks decide everything", kind: "Halive, reel", shape: "tall" },
-      { id: "bewakoof-winter", title: "Winter is here", kind: "Bewakoof, store reel", shape: "tall" }
+      { id: "creator-community", title: "A community for creators", kind: "Motion graphics promo", shape: "wide" }
     ],
     [
-      { id: "gully-labs-community", title: "No link in bio", kind: "Gully Labs, reel", shape: "tall" },
-      { id: "startup-podcast", title: "What sets a startup apart", kind: "Podcast opener", shape: "wide" },
-      { id: "chikankari", title: "What is Chikankari?", kind: "Fashion reel", shape: "tall" }
-    ],
-    [
-      { id: "galaxy-dessert", title: "Room for dessert", kind: "Galaxy Pizza, food reel", shape: "tall" },
       { id: "gully-labs-story", title: "India's own sneaker story", kind: "Gully Labs, ad", shape: "tall" },
-      { id: "halive-niches", title: "Most niches are fake", kind: "Halive, reel", shape: "tall" },
-      { id: "billionaire-impact", title: "The infinite money glitch", kind: "Podcast short", shape: "tall" }
+      { id: "startup-podcast", title: "What sets a startup apart", kind: "Podcast opener", shape: "wide" }
     ],
     [
       { id: "faceless-youtube", title: "Going faceless on YouTube", kind: "Motion graphics explainer", shape: "wide", under: "brief" },
-      { id: "discipline", title: "Skills over university?", kind: "Talking-head reel", shape: "tall" },
+      { id: "halive-niches", title: "Most niches are fake", kind: "Halive, reel", shape: "tall" },
       { id: "feminism", title: "What feminism means", kind: "Talking-head reel", shape: "tall" }
     ],
     [
-      { id: "state-budgets", title: "Where state money goes", kind: "News explainer reel", shape: "tall" },
+      { id: "billionaire-impact", title: "The infinite money glitch", kind: "Podcast short", shape: "tall" },
       { id: "levels-of-consciousness", title: "Levels in consciousness", kind: "Podcast clip", shape: "wide" }
-    ],
-    [
-      { id: "youtube-titles", title: "Getting more YouTube views", kind: "Memoji explainer", shape: "wide" },
-      { id: "creator-community", title: "A community for creators", kind: "Motion graphics promo", shape: "wide" }
     ]
   ]
 };
