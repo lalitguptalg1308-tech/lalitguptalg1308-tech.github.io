@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lalit Gupta, Video Editor</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Brand films, reels, podcasts and motion graphics edited by Lalit Gupta.">
+<meta property="og:title" content="Lalit Gupta, Video Editor">
+<meta property="og:description" content="Brand films, reels, podcasts and motion graphics.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://lalitguptalg1308-tech.github.io/">
+<meta property="og:url" content="https://lalitguptalg1308-tech.github.io/">
+<meta property="og:image" content="https://lalitguptalg1308-tech.github.io/media/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#101111">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23d8ff3e'/%3E%3Cpath d='M12 9l12 7-12 7z' fill='%23131414'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@300..800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<script>if(!location.hash&&!sessionStorage.lg){sessionStorage.lg=1;document.body.className="intro"}</script>
+<div id="intro" aria-hidden="true"><b>LG.</b><i></i></div>
+<div id="cur" aria-hidden="true"><span></span></div>
+<div id="page">
+  <header class="top">
+    <a href="#top" aria-label="Lalit Gupta, back to top">LG.</a>
+    <nav><a href="#work">Work</a><a href="#contact">Contact</a></nav>
+  </header>
+
+  <section id="top" class="desk">
+    <div class="panel metal name">
+      <h1 id="name">Lalit Gupta</h1>
+      <p>Video editor. Brand films, reels, podcasts and motion graphics.</p>
+    </div>
+
+    <div class="panel monitor">
+      <button id="screen" type="button" aria-label="Play all videos">
+        <img id="still" src="media/hero-wide.webp" alt="" fetchpriority="high">
+        <b id="osd"></b>
+      </button>
+      <div class="strip">
+        <div aria-live="polite"><b id="ch-title">Highlights</b><span id="ch-kind">Turn the dial to browse</span></div>
+        <button id="ch-play" class="key hot" type="button">Play all</button>
+      </div>
+    </div>
+
+    <div class="panel control">
+      <button id="ch-prev" class="key" type="button" aria-label="Previous video on the monitor"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+      <div id="dial" role="slider" tabindex="0" aria-label="Choose a video" aria-valuemin="0" aria-valuenow="0" aria-valuetext="Highlights"><svg id="ticks" viewBox="0 0 200 200" aria-hidden="true"></svg><i id="knob"><i></i></i></div>
+      <button id="ch-next" class="key" type="button" aria-label="Next video on the monitor"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+    </div>
+
+    <div class="panel status"><i class="lamp"></i><div><b>Available for work</b><span>New projects welcome</span></div></div>
+    <div class="panel place"><b>India<br>Worldwide</b><span id="clock"></span></div>
+    <ul class="panel tools" aria-label="Software I use"></ul>
+    <a class="panel press" href="#contact"><b>Start a project</b><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+  </section>
+
+  <main id="work" aria-label="Videos"></main>
+  <template id="t-about"><div class="panel metal about"><p>I turn ideas into short-form stories, films and visual experiences.</p></div></template>
+  <template id="t-brief"><a class="panel press" href="#contact"><b>Got footage that needs a cut?</b><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a></template>
+
+  <section id="contact" class="panel neon">
+    <h2>Let's make something.</h2>
+    <div class="links"></div>
+    <p id="sample" hidden>These contact details are samples. Add your own in config.js before sharing this page.</p>
+  </section>
+  <footer><span id="foot"></span><a href="#top">Back to top</a></footer>
+</div>
+
+<div id="viewer" role="dialog" aria-modal="true" aria-label="Video player" hidden>
+  <div id="reel" tabindex="-1"></div>
+  <div id="spin" hidden></div>
+  <button id="sound" hidden>Tap for sound</button>
+  <button id="close" class="ic" aria-label="Close player"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <div id="steps">
+    <button id="prev" class="ic" aria-label="Previous video"><svg viewBox="0 0 24 24"><path d="M6 15l6-6 6 6"/></svg></button>
+    <button id="next" class="ic" aria-label="Next video"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button>
+  </div>
+  <div id="bar">
+    <input id="seek" type="range" min="0" max="1000" value="0" step="1" aria-label="Seek">
+    <button id="play" class="ic" aria-label="Pause"><svg viewBox="0 0 24 24"><path class="i-play" d="M8 5l11 7-11 7z"/><path class="i-pause" d="M8 5v14M16 5v14"/></svg></button>
+    <div id="cap"><b></b><span></span></div>
+    <button id="mute" class="ic" aria-label="Mute"><svg viewBox="0 0 24 24"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500z"/><path class="i-on" d="M15.500 9a4 4 0 010 6M18 6.500a8 8 0 010 11"/><path class="i-off" d="M16 9.500l5 5M21 9.500l-5 5"/></svg></button>
+    <button id="full" class="ic" aria-label="Full screen"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+  </div>
+</div>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
