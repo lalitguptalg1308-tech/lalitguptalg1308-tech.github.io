@@ -28,7 +28,7 @@ window.SITE = {
     ],
     [
       { id: "gully-labs-film", title: "Streets and sneakers", kind: "Gully Labs, brand film", shape: "square" },
-      { id: "creator-community", title: "A community for creators", kind: "Motion graphics promo", shape: "wide" }
+      { id: "levels-of-consciousness", title: "Levels in consciousness", kind: "Podcast clip", shape: "wide" }
     ],
     [
       { id: "gully-labs-story", title: "India's own sneaker story", kind: "Gully Labs, ad", shape: "tall" },
@@ -41,7 +41,7 @@ window.SITE = {
     ],
     [
       { id: "billionaire-impact", title: "The infinite money glitch", kind: "Podcast short", shape: "tall" },
-      { id: "levels-of-consciousness", title: "Levels in consciousness", kind: "Podcast clip", shape: "wide" }
+      { id: "creator-community", title: "A community for creators", kind: "Motion graphics promo", shape: "wide" }
     ]
   ]
 };
