@@ -265,6 +265,22 @@ function speed() {
 function pick() { const m = speed(); quality = Math.min(quality, m < 1.6 ? 480 : m < 6 ? 720 : 1080); }
 
 const src = i => `media/${list[i].id}-${quality}.mp4`;
+// The host takes a second or two to fetch a video nobody has opened in the last ten
+// minutes. Asking for its first two bytes as its card comes near gets that wait out of the way.
+const woken = {};
+function wake(i) {
+  if (i < 0 || i >= list.length || net.saveData) return;
+  const u = src(i), now = Date.now();
+  if (now - (woken[u] || 0) < 48e4) return;
+  woken[u] = now;
+  fetch(u, { headers: { Range: "bytes=0-1" }, cache: "no-store", priority: "low" })
+    .then(r => { if (r.status !== 206 && r.body) r.body.cancel(); }).catch(() => delete woken[u]);
+}
+{
+  const cards = [...document.querySelectorAll(".card")];
+  const near = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) wake(cards.indexOf(e.target)); }), { rootMargin: "100% 0px" });
+  cards.forEach(c => near.observe(c));
+}
 function load(i) {
   if (i < 0 || i >= list.length) return;
   const v = at(i);
@@ -296,6 +312,7 @@ function activate(i) {
   $("#cap b").textContent = it.title; $("#cap span").textContent = it.kind;
   history.replaceState({ v: 1 }, "", "#" + it.id);
   start(v); paint();
+  wake(i + 1); wake(i + 2);
   if (v.readyState < 3) { busy(true); quiet(); }
   neighbours();
 }
