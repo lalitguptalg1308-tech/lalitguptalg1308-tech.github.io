@@ -1,0 +1,3 @@
+*.mp4 binary -delta
+*.webp binary -delta
+* -text
