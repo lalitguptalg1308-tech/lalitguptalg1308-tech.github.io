@@ -18,7 +18,7 @@ window.SITE = {
   // under: puts the "about" or "brief" panel below a wide video that sits beside two tall ones
   rows: [
     [
-      { id: "history-of-money", title: "Where money came from", kind: "Documentary", shape: "wide" },
+      { id: "startup-podcast", title: "What sets a startup apart", kind: "Podcast opener", shape: "wide" },
       { id: "yellow", title: "The new Yellow Pages", kind: "Yellow Pages Malta, promo", shape: "tall" }
     ],
     [
@@ -32,7 +32,7 @@ window.SITE = {
     ],
     [
       { id: "gully-labs-story", title: "India's own sneaker story", kind: "Gully Labs, ad", shape: "tall" },
-      { id: "startup-podcast", title: "What sets a startup apart", kind: "Podcast opener", shape: "wide" }
+      { id: "history-of-money", title: "Where money came from", kind: "Documentary", shape: "wide" }
     ],
     [
       { id: "faceless-youtube", title: "Going faceless on YouTube", kind: "Motion graphics explainer", shape: "wide", under: "brief" },
